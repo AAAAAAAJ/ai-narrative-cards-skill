@@ -1,0 +1,140 @@
+# 一题成卷 · AI 话题叙事卡牌组生成器
+
+> 将任何 AI 话题 / 热点 / 技术概念，转化为一套 **6 张具有叙事弧线** 的可视化知识卡牌组——专为小红书、公众号、视频号等社交平台传播设计。
+
+基于 **Claude Skills** + **万相 2.7**（Wan 2.7）构建，利用其组图一致性、原生 2K/4K 中文文字渲染和 HEX 精准控色能力，实现 **「一个话题 → 六张卡牌 → 一套完整故事」** 的内容生产闭环。
+
+[English](#english) | [中文](#中文)
+
+---
+
+## 中文
+
+### 🎯 这是什么
+
+这是一个 Claude Code / Claude Desktop 的 Skill。调用后，Claude 会化身为一位 **AI 领域知识架构师 + 视觉叙事导演 + 社交传播策略师**，带你完成一套 6 张卡牌的生产：
+
+| 卡牌 | 角色 | 任务 |
+|------|------|------|
+| 01 · 🎬 Hook 引爆卡 | 电影预告片 | 用一个惊人的数据 / 观点抓住注意力 |
+| 02 · 🔍 Context 背景卡 | 纪录片开场 | 讲清楚"为什么现在这件事重要" |
+| 03 · 💡 Core 核心卡 | 白皮书图解 | 把核心概念 / 技术讲明白 |
+| 04 · 📊 Evidence 论证卡 | 研究报告 | 用数据、对比、案例证明 |
+| 05 · 🌍 Impact 影响卡 | 行业分析师视角 | 展示对行业 / 职业 / 生活的影响 |
+| 06 · 🚀 Action 行动卡 | 教练的清单 | 告诉读者下一步该做什么 |
+
+### ✨ 核心能力
+
+- **叙事驱动**：6 张卡牌构成完整叙事弧线（Hook → 背景 → 核心 → 论证 → 影响 → 行动）
+- **信息密度**：每张卡牌至少 3 个具体信息点（数字、名称、时间、对比）
+- **视觉一致性**：统一色彩系统 + 统一排版，通过 HEX 精准控色
+- **传播优先**：每张卡牌可独立传播，组合更有力量
+- **平台适配**：小红书 3:4 / 公众号 16:9 / 朋友圈 1:1
+
+### 🚀 安装
+
+把 `SKILL.md` 放到 Claude 的 skills 目录：
+
+```bash
+# Claude Code
+mkdir -p ~/.claude/skills/narrative-cards
+cp SKILL.md ~/.claude/skills/narrative-cards/
+
+# 或 clone 仓库
+git clone https://github.com/<your-username>/ai-narrative-cards-skill.git \
+  ~/.claude/skills/narrative-cards
+```
+
+### 🔧 前置依赖
+
+- 已配置 `DASHSCOPE_API_KEY` 环境变量（阿里云百炼 / 万相 2.7 API Key）
+- Claude Code 或支持 Skills 的 Claude 客户端
+
+### 💡 使用示例
+
+在 Claude 中触发：
+
+```
+请用「一题成卷」帮我做一套卡牌，话题是：Claude 4 发布，首次在所有主流 Benchmark 超越 GPT-4o
+```
+
+Claude 会依次完成：询问受众 / 平台 / 风格 → 深度研究话题 → 设计 6 幕叙事 → 生成文字稿让你确认 → 调用万相 2.7 生成 6 张卡牌。
+
+### 📁 目录结构
+
+```
+ai-narrative-cards-skill/
+├── SKILL.md          # Skill 定义与完整 Prompt 模板
+├── README.md         # 你正在看
+└── LICENSE           # MIT
+```
+
+---
+
+## English
+
+### 🎯 What is this
+
+A Claude Skill that transforms any AI topic into a **6-card visual narrative deck**, optimized for social media platforms (Xiaohongshu / WeChat / Video Accounts).
+
+Powered by **Claude Skills** + **Wan 2.7** (Alibaba's image model), leveraging its multi-image consistency, native 2K/4K Chinese text rendering, and HEX-precise color control to deliver **"One topic → Six cards → One complete story."**
+
+### ✨ Core capabilities
+
+| Card | Role | Task |
+|------|------|------|
+| 01 · 🎬 Hook | Movie trailer | Grab attention with a striking data point |
+| 02 · 🔍 Context | Documentary opening | Explain why this matters *now* |
+| 03 · 💡 Core | Whitepaper diagram | Make the core concept clear |
+| 04 · 📊 Evidence | Research report | Prove it with data and cases |
+| 05 · 🌍 Impact | Industry analyst | Map effects on industries & roles |
+| 06 · 🚀 Action | Coach's checklist | Tell readers what to do next |
+
+- **Narrative-driven**: 6 cards form a complete arc (Hook → Context → Core → Evidence → Impact → Action)
+- **Information density**: every card contains ≥3 concrete facts (numbers, names, timelines, comparisons)
+- **Visual consistency**: unified color system + typography, HEX-precise across all 6 cards
+- **Platform-ready**: 3:4 for Xiaohongshu, 16:9 for WeChat, 1:1 for feed/video
+
+### 🚀 Install
+
+```bash
+mkdir -p ~/.claude/skills/narrative-cards
+cp SKILL.md ~/.claude/skills/narrative-cards/
+
+# Or clone
+git clone https://github.com/<your-username>/ai-narrative-cards-skill.git \
+  ~/.claude/skills/narrative-cards
+```
+
+### 🔧 Requirements
+
+- `DASHSCOPE_API_KEY` env var (Aliyun Bailian / Wan 2.7 API key)
+- Claude Code or any Claude client that supports Skills
+
+### 💡 Usage
+
+Trigger it from Claude:
+
+```
+Use "narrative-cards" to build a 6-card deck about:
+Claude 4 released, first model to beat GPT-4o across every major benchmark.
+```
+
+Claude will: ask for audience / platform / style → research → design the 6-act arc →
+show you the text draft for approval → call Wan 2.7 to generate all 6 cards.
+
+---
+
+## 📜 License
+
+MIT License — see [LICENSE](./LICENSE).
+
+## 🤝 Contributing
+
+Issues and PRs welcome. If you build cards with this skill, consider sharing examples!
+
+## 🙏 Credits
+
+- Built for the [WaytoAGI](https://waytoagi.com) community
+- Image generation powered by [Wan 2.7 / 万相 2.7](https://tongyi.aliyun.com/wanxiang/)
+- Skill format: [Anthropic Claude Skills](https://docs.anthropic.com/en/docs/claude-code/skills)
