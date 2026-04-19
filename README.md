@@ -29,6 +29,28 @@
 
 ---
 
+## 🖼️ Demo · 以 "济州岛攻略" 为例（Gemini 3.1 Flash Image）
+
+同一套叙事骨架，换个模型、换个题材，看看效果。话题「济州岛攻略 · 5 天 4 夜自由行」：
+
+<table>
+  <tr>
+    <td width="33%"><img src="./examples-jeju/card-01-hook.jpg" alt="01 Hook"/><br/><sub><b>01 · 🎬 Hook</b> 30 天免签</sub></td>
+    <td width="33%"><img src="./examples-jeju/card-02-context.jpg" alt="02 Context"/><br/><sub><b>02 · 🔍 Context</b> 为什么 2026 必去</sub></td>
+    <td width="33%"><img src="./examples-jeju/card-03-core.jpg" alt="03 Core"/><br/><sub><b>03 · 💡 Core</b> 5 天 4 夜黄金环岛</sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="./examples-jeju/card-04-evidence.jpg" alt="04 Evidence"/><br/><sub><b>04 · 📊 Evidence</b> 预算拆解</sub></td>
+    <td width="33%"><img src="./examples-jeju/card-05-impact.jpg" alt="05 Impact"/><br/><sub><b>05 · 🌍 Impact</b> 谁最适合去</sub></td>
+    <td width="33%"><img src="./examples-jeju/card-06-action.jpg" alt="06 Action"/><br/><sub><b>06 · 🚀 Action</b> 1 周内出发清单</sub></td>
+  </tr>
+</table>
+
+> 模型：`gemini-3.1-flash-image-preview` (via [apimart.ai](https://apimart.ai))，3:4 · 2K · 单张 30-60s。
+> **证明：同一套叙事模板 + Prompt 结构，在 Wan 2.7 / Gemini 3.1 / Seedream / DALL·E 任意模型上都能稳定出图，题材也不限于 AI。**
+
+---
+
 ## 中文
 
 ### 🎯 这是什么
