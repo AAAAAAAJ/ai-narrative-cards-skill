@@ -8,6 +8,27 @@
 
 ---
 
+## 🖼️ Demo · 以 "AI Agent" 为例
+
+下面是用这个 skill 实际跑出的一套 6 张卡牌，话题「AI Agent · 620 亿美元市场规模」：
+
+<table>
+  <tr>
+    <td width="33%"><img src="./examples/card-01-hook.jpg" alt="01 Hook 引爆卡"/><br/><sub><b>01 · 🎬 Hook</b> 引爆卡</sub></td>
+    <td width="33%"><img src="./examples/card-02-context.jpg" alt="02 Context 背景卡"/><br/><sub><b>02 · 🔍 Context</b> 背景卡</sub></td>
+    <td width="33%"><img src="./examples/card-03-core.jpg" alt="03 Core 核心卡"/><br/><sub><b>03 · 💡 Core</b> 核心卡</sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="./examples/card-04-evidence.jpg" alt="04 Evidence 论证卡"/><br/><sub><b>04 · 📊 Evidence</b> 论证卡</sub></td>
+    <td width="33%"><img src="./examples/card-05-impact.jpg" alt="05 Impact 影响卡"/><br/><sub><b>05 · 🌍 Impact</b> 影响卡</sub></td>
+    <td width="33%"><img src="./examples/card-06-action.jpg" alt="06 Action 行动卡"/><br/><sub><b>06 · 🚀 Action</b> 行动卡</sub></td>
+  </tr>
+</table>
+
+> 全部 6 张由 **万相 2.7** 一次生成，共享同一套 HEX 色系（AI Agent 配色：`#00BFA5` 主色 / `#FF6D00` 高亮）。
+
+---
+
 ## 中文
 
 ### 🎯 这是什么
