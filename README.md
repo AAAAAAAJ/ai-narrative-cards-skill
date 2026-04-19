@@ -46,7 +46,7 @@
   </tr>
 </table>
 
-> 模型：`gemini-3.1-flash-image-preview` (via [apimart.ai](https://apimart.ai))，3:4 · 2K · 单张 30-60s。
+> 模型：`gemini-3.1-flash-image-preview` (via [apimart.ai](https://apimart.ai/?sourceChannel=waytoagi))，3:4 · 2K · 单张 30-60s。
 > **证明：同一套叙事模板 + Prompt 结构，在 Wan 2.7 / Gemini 3.1 / Seedream / DALL·E 任意模型上都能稳定出图，题材也不限于 AI。**
 
 ---
